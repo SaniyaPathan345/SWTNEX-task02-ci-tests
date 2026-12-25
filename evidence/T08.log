@@ -1,0 +1,27 @@
+$ python -m pytest -v
+============================= test session starts =============================
+platform win32 -- Python 3.13.5, pytest-9.1.1, pluggy-1.7.0 -- .\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: .
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 15 items
+
+tests/test_validate.py::test_supplied_data_passes PASSED                 [  6%]
+tests/test_validate.py::test_csv_and_mock_json_match PASSED              [ 13%]
+tests/test_validate.py::test_missing_or_empty_input_exits_2[does_not_exist.csv] PASSED [ 20%]
+tests/test_validate.py::test_missing_or_empty_input_exits_2[synthetic_empty.csv] PASSED [ 26%]
+tests/test_validate.py::test_missing_or_empty_input_exits_2[synthetic_header_only.csv] PASSED [ 33%]
+tests/test_validate.py::test_missing_value_is_reported PASSED            [ 40%]
+tests/test_validate.py::test_constraint_violations_exit_1 PASSED         [ 46%]
+tests/test_validate.py::test_each_rule_rejects_bad_value[run_id-1] PASSED [ 53%]
+tests/test_validate.py::test_each_rule_rejects_bad_value[stage-cancelled] PASSED [ 60%]
+tests/test_validate.py::test_each_rule_rejects_bad_value[status-done] PASSED [ 66%]
+tests/test_validate.py::test_each_rule_rejects_bad_value[duration_seconds--1] PASSED [ 73%]
+tests/test_validate.py::test_each_rule_rejects_bad_value[duration_seconds-4.5] PASSED [ 80%]
+tests/test_validate.py::test_each_rule_rejects_bad_value[version-Version 9] PASSED [ 86%]
+tests/test_validate.py::test_duplicate_run_id_rejected PASSED            [ 93%]
+tests/test_validate.py::test_report_is_written PASSED                    [100%]
+
+============================= 15 passed in 0.15s ==============================
+exit code: 0

@@ -1,0 +1,3 @@
+$ python src/validate.py data/samples/synthetic_empty.csv
+FAIL (input): input file is empty: data\samples\synthetic_empty.csv
+exit code: 2

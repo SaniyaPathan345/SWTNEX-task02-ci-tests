@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+run_id,RUN-0001,Synthetic identifier; preserve as text
+stage,processing,Stage; fictional practice value
+status,pending,Status; fictional practice value
+duration_seconds,41,Duration seconds; fictional practice value
+version,Version 1,Version; fictional practice value

@@ -1,0 +1,14 @@
+{
+  "records": 24,
+  "duration_seconds": {
+    "min": 6,
+    "max": 94,
+    "average": 58.25
+  },
+  "records_per_stage": {
+    "complete": 5,
+    "processing": 7,
+    "received": 3,
+    "shipped": 9
+  }
+}

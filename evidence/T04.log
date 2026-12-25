@@ -1,0 +1,4 @@
+$ python src/validate.py data/samples/synthetic_missing_value.csv
+FAIL: 1 problem(s) found
+  - line 2: missing value for status
+exit code: 1

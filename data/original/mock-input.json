@@ -1,0 +1,170 @@
+[
+  {
+    "run_id": "RUN-0001",
+    "stage": "processing",
+    "status": "pending",
+    "duration_seconds": 41,
+    "version": "Version 1"
+  },
+  {
+    "run_id": "RUN-0002",
+    "stage": "shipped",
+    "status": "open",
+    "duration_seconds": 6,
+    "version": "Version 2"
+  },
+  {
+    "run_id": "RUN-0003",
+    "stage": "complete",
+    "status": "closed",
+    "duration_seconds": 93,
+    "version": "Version 3"
+  },
+  {
+    "run_id": "RUN-0004",
+    "stage": "processing",
+    "status": "closed",
+    "duration_seconds": 39,
+    "version": "Version 4"
+  },
+  {
+    "run_id": "RUN-0005",
+    "stage": "complete",
+    "status": "closed",
+    "duration_seconds": 75,
+    "version": "Version 5"
+  },
+  {
+    "run_id": "RUN-0006",
+    "stage": "received",
+    "status": "open",
+    "duration_seconds": 94,
+    "version": "Version 1"
+  },
+  {
+    "run_id": "RUN-0007",
+    "stage": "complete",
+    "status": "open",
+    "duration_seconds": 48,
+    "version": "Version 2"
+  },
+  {
+    "run_id": "RUN-0008",
+    "stage": "shipped",
+    "status": "open",
+    "duration_seconds": 59,
+    "version": "Version 3"
+  },
+  {
+    "run_id": "RUN-0009",
+    "stage": "processing",
+    "status": "closed",
+    "duration_seconds": 53,
+    "version": "Version 4"
+  },
+  {
+    "run_id": "RUN-0010",
+    "stage": "processing",
+    "status": "pending",
+    "duration_seconds": 41,
+    "version": "Version 5"
+  },
+  {
+    "run_id": "RUN-0011",
+    "stage": "received",
+    "status": "pending",
+    "duration_seconds": 39,
+    "version": "Version 1"
+  },
+  {
+    "run_id": "RUN-0012",
+    "stage": "shipped",
+    "status": "open",
+    "duration_seconds": 94,
+    "version": "Version 2"
+  },
+  {
+    "run_id": "RUN-0013",
+    "stage": "shipped",
+    "status": "closed",
+    "duration_seconds": 88,
+    "version": "Version 3"
+  },
+  {
+    "run_id": "RUN-0014",
+    "stage": "processing",
+    "status": "pending",
+    "duration_seconds": 49,
+    "version": "Version 4"
+  },
+  {
+    "run_id": "RUN-0015",
+    "stage": "complete",
+    "status": "open",
+    "duration_seconds": 39,
+    "version": "Version 5"
+  },
+  {
+    "run_id": "RUN-0016",
+    "stage": "shipped",
+    "status": "open",
+    "duration_seconds": 47,
+    "version": "Version 1"
+  },
+  {
+    "run_id": "RUN-0017",
+    "stage": "shipped",
+    "status": "closed",
+    "duration_seconds": 80,
+    "version": "Version 2"
+  },
+  {
+    "run_id": "RUN-0018",
+    "stage": "received",
+    "status": "open",
+    "duration_seconds": 64,
+    "version": "Version 3"
+  },
+  {
+    "run_id": "RUN-0019",
+    "stage": "complete",
+    "status": "open",
+    "duration_seconds": 87,
+    "version": "Version 4"
+  },
+  {
+    "run_id": "RUN-0020",
+    "stage": "shipped",
+    "status": "closed",
+    "duration_seconds": 9,
+    "version": "Version 5"
+  },
+  {
+    "run_id": "RUN-0021",
+    "stage": "shipped",
+    "status": "pending",
+    "duration_seconds": 73,
+    "version": "Version 1"
+  },
+  {
+    "run_id": "RUN-0022",
+    "stage": "shipped",
+    "status": "open",
+    "duration_seconds": 51,
+    "version": "Version 2"
+  },
+  {
+    "run_id": "RUN-0023",
+    "stage": "processing",
+    "status": "open",
+    "duration_seconds": 48,
+    "version": "Version 3"
+  },
+  {
+    "run_id": "RUN-0024",
+    "stage": "processing",
+    "status": "pending",
+    "duration_seconds": 81,
+    "version": "Version 4"
+  }
+]

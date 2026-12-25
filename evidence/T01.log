@@ -1,0 +1,3 @@
+$ python src/validate.py data/original/practice-data.csv --report output/summary.json
+PASS: 24 records satisfy all rules
+exit code: 0

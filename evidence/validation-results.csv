@@ -1,0 +1,9 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,exit code 0,exit code 0,PASS,evidence/T01.log
+T02,Missing or empty input,exit code 2,exit code 2,PASS,evidence/T02.log
+T03,Constraint violation,exit code 1,exit code 1,PASS,evidence/T03.log
+T04,Missing value in a record,exit code 1,exit code 1,PASS,evidence/T04.log
+T05,Lint gate blocks an unused import,exit code 1,exit code 1,PASS,evidence/T05.log
+T06,Test gate blocks a failing test,exit code 1,exit code 1,PASS,evidence/T06.log
+T07,Lint gate on project code,exit code 0,exit code 0,PASS,evidence/T07.log
+T08,Full test suite,exit code 0,exit code 0,PASS,evidence/T08.log

@@ -1,0 +1,8 @@
+$ python src/validate.py data/samples/synthetic_constraint_violation.csv
+FAIL: 5 problem(s) found
+  - line 2: duration_seconds='-5' must be a whole number, 0 or more
+  - line 3: stage='cancelled' must be one of ['complete', 'processing', 'received', 'shipped']
+  - line 4: run_id='RUN-9002' is a duplicate
+  - line 4: duration_seconds='abc' must be a whole number, 0 or more
+  - line 4: version='Version 9' must be Version 1 to Version 5
+exit code: 1

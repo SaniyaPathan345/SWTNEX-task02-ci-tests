@@ -1,0 +1,25 @@
+run_id,stage,status,duration_seconds,version
+RUN-0001,processing,pending,41,Version 1
+RUN-0002,shipped,open,6,Version 2
+RUN-0003,complete,closed,93,Version 3
+RUN-0004,processing,closed,39,Version 4
+RUN-0005,complete,closed,75,Version 5
+RUN-0006,received,open,94,Version 1
+RUN-0007,complete,open,48,Version 2
+RUN-0008,shipped,open,59,Version 3
+RUN-0009,processing,closed,53,Version 4
+RUN-0010,processing,pending,41,Version 5
+RUN-0011,received,pending,39,Version 1
+RUN-0012,shipped,open,94,Version 2
+RUN-0013,shipped,closed,88,Version 3
+RUN-0014,processing,pending,49,Version 4
+RUN-0015,complete,open,39,Version 5
+RUN-0016,shipped,open,47,Version 1
+RUN-0017,shipped,closed,80,Version 2
+RUN-0018,received,open,64,Version 3
+RUN-0019,complete,open,87,Version 4
+RUN-0020,shipped,closed,9,Version 5
+RUN-0021,shipped,pending,73,Version 1
+RUN-0022,shipped,open,51,Version 2
+RUN-0023,processing,open,48,Version 3
+RUN-0024,processing,pending,81,Version 4
