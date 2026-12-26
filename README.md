@@ -72,6 +72,11 @@ python run_evidence.py                                  # rebuild evidence
 **Data summary:** 24 records · duration min 6 s, max 94 s, average 58.25 s
 (complete 5, processing 7, received 3, shipped 9)
 
+## 🟢 GitHub Actions run
+
+Run **CI #1** (commit `ad0e1f4`) completed successfully on GitHub, so all three
+gates passed there.
+
 ## 🔧 A fix made along the way
 
 The first lint run failed with 4 findings (loop variables used inside a nested
@@ -93,7 +98,7 @@ run_evidence.py            re-runs every case
 
 ## ⚠️ Limitations
 
-- The evidence above is from a local run, not from a GitHub Actions run.
+- The case table and logs above come from local runs, not from GitHub Actions.
 - The gates check format and allowed values, not business logic. For example,
   `stage=complete` with `status=open` is accepted.
 - Tool versions are pinned; GitHub Actions are pinned to major versions only.
