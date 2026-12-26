@@ -3,6 +3,8 @@
 **Swynex DevOps Internship · Task 02: Build CI tests**
 *Simulated practice project. All data is fictional.*
 
+👩‍💻 **Prepared by: Saniya Pathan** ([@SaniyaPathan345](https://github.com/SaniyaPathan345))
+
 ![Python](https://img.shields.io/badge/Python-3.13-2563eb?logo=python&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/CI-GitHub_Actions-0f1b33?logo=githubactions&logoColor=white)
 ![Ruff](https://img.shields.io/badge/Lint-Ruff-7c3aed)
