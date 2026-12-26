@@ -17,5 +17,5 @@ E       assert 1 == 2
 <temp>\test_broken.py:2: AssertionError
 =========================== short test summary info ===========================
 FAILED ..\..\dev::test_broken - assert 1 == 2
-============================== 1 failed in 0.11s ==============================
+============================== 1 failed in 0.43s ==============================
 exit code: 1
