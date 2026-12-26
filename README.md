@@ -76,8 +76,10 @@ python run_evidence.py                                  # rebuild evidence
 
 ## 🟢 GitHub Actions run
 
-Run **CI #1** (commit `ad0e1f4`) completed successfully on GitHub, so all three
-gates passed there.
+Run **CI #3** (commit `b9858c6`) completed successfully on GitHub: all three
+gates passed.
+
+![GitHub Actions run with lint, test and data gates passed](evidence/github-actions.jpg)
 
 ## 🔧 A fix made along the way
 
